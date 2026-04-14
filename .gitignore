@@ -1,0 +1,18 @@
+# 编译输出目录
+x64/
+Debug/
+Release/
+
+# 编译中间文件
+*.obj
+*.pdb
+*.ilk
+*.idb
+*.iobj
+*.ipdb
+*.tlog
+*.log
+*.recipe
+
+# VS 用户配置
+*.user
