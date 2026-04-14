@@ -1,4 +1,13 @@
-# 编译输出目录
+# Visual Studio 缓存
+.vs/
+*.suo
+*.user
+*.aps
+*.ipch
+*.db
+*.sdf
+
+# 编译输出
 x64/
 Debug/
 Release/
