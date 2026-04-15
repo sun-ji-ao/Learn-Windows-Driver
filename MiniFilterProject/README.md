@@ -178,3 +178,11 @@ flowchart LR
   - `MinifilterDrv/minifilterEntry.c`（驱动处理逻辑）
   - `MiniFilterApp/FilterCommClient.*` 与 `Filter_main.cpp`（用户态调用）
 - 为 README 增加“变更记录”小节，持续记录功能演进与兼容性说明。
+
+---
+
+## 参考资料
+1.https://cloud.tencent.com/developer/article/2337823?policyId=20240001&frompage=seopage
+2.https://cloud.tencent.com/developer/article/2366841?policyId=1004
+3.https://cloud.tencent.com/developer/article/1395241?policyId=1004
+
