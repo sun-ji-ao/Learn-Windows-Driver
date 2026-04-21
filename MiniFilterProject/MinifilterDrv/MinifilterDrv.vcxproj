@@ -108,9 +108,11 @@
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="minifilter.h" />
+    <ClInclude Include="scanner.h" />
   </ItemGroup>
   <ItemGroup>
     <ClCompile Include="minifilterEntry.c" />
+    <ClCompile Include="scanner.c" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
