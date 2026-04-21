@@ -48,16 +48,7 @@ NTSTATUS DriverEntry(PDRIVER_OBJECT DriverObject, PUNICODE_STRING RegistryPath) 
 	}
 	DbgPrint("FltRegisterFilter success!\n");
 
-	//2.启动过滤器
-	status = FltStartFiltering(gFilterHandle);
-	if (!NT_SUCCESS(status)) {
-		FltUnregisterFilter(gFilterHandle);
-		DbgPrint("FltStartFiltering failed: 0x%x\n", status);
-		return status;
-	}
-	DbgPrint("Filter registered and started successfully.\n");
-
-	//3.创建通信端口
+	//2.创建通信端口
 	status = CreateCommunicationPort(gFilterHandle);
 	if (!NT_SUCCESS(status)) {
 		FltUnregisterFilter(gFilterHandle);
@@ -65,6 +56,15 @@ NTSTATUS DriverEntry(PDRIVER_OBJECT DriverObject, PUNICODE_STRING RegistryPath) 
 		return status;
 	}
 	DbgPrint("CreateCommunicationPort success!\n");
+
+	//3.启动过滤器
+	status = FltStartFiltering(gFilterHandle);
+	if (!NT_SUCCESS(status)) {
+		FltUnregisterFilter(gFilterHandle);
+		DbgPrint("FltStartFiltering failed: 0x%x\n", status);
+		return status;
+	}
+	DbgPrint("Filter registered and started successfully.\n");
 
 	return status;
 }
